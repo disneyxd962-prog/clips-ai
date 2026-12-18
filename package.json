@@ -1,0 +1,21 @@
+{
+  "name": "clip-ai-backend",
+  "version": "1.0.0",
+  "description": "Servidor que descarga vídeos de YouTube, los transcribe, detecta los mejores momentos con IA y genera clips con subtítulos quemados.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "uuid": "^9.0.1",
+    "youtube-dl-exec": "^3.0.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
